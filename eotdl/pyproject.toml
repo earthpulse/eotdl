@@ -1,6 +1,6 @@
 [project]
 name = "eotdl"
-version = "2026.02.27"
+version = "2026.06.29"
 description = "Earth Observation Training Data Lab"
 authors = [
     {name = "earthpulse", email = "it@earthpulse.es"},
